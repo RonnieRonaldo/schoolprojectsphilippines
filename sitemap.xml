@@ -1,53 +1,24 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://schoolprojectsphilippines.com/</loc>
-    <lastmod>2026-10-05</lastmod>
-  </url>
-
-  <url>
-    <loc>https://schoolprojectsphilippines.com/water-cycle-project.html</loc>
-    <lastmod>2026-10-05</lastmod>
-  </url>
-
-  <url>
-    <loc>https://schoolprojectsphilippines.com/ocean-habitat-diorama.html</loc>
-    <lastmod>2026-09-05</lastmod>
-  </url>
-
-  <url>
-    <loc>https://schoolprojectsphilippines.com/forest-habitat-diorama.html</loc>
-    <lastmod>2026-09-05</lastmod>
-  </url>
-
-  <url>
-    <loc>https://schoolprojectsphilippines.com/rainforest-habitat-diorama.html</loc>
-    <lastmod>2026-09-05</lastmod>
-  </url>
-
-  <url>
-    <loc>https://schoolprojectsphilippines.com/desert-habitat-diorama.html</loc>
-    <lastmod>2026-09-05</lastmod>
-  </url>
-
-  <url>
-    <loc>https://schoolprojectsphilippines.com/savanna-habitat-diorama.html</loc>
-    <lastmod>2026-09-05</lastmod>
-  </url>
-
-  <url>
-    <loc>https://schoolprojectsphilippines.com/volcano-school-project-ph.html</loc>
-    <lastmod>2026-09-26</lastmod>
-  </url>
-
-  <url>
-    <loc>https://schoolprojectsphilippines.com/arctic-animals-diorama.html</loc>
-    <lastmod>2026-09-13</lastmod>
-  </url>
-
-<url><loc>https://schoolprojectsphilippines.com/faq.html</loc></url>
-<url><loc>https://schoolprojectsphilippines.com/about.html</loc></url>
-<url><loc>https://schoolprojectsphilippines.com/contact.html</loc></url>
-<url><loc>https://schoolprojectsphilippines.com/horse-farm-diorama.html</loc><lastmod>2026-09-23</lastmod></url>
-<url><loc>https://schoolprojectsphilippines.com/how-to-make-water-cycle-model.html</loc><lastmod>2026-10-05</lastmod></url></urlset>
+  <url><loc>https://schoolprojectsphilippines.com/</loc></url>
+  <url><loc>https://schoolprojectsphilippines.com/about</loc></url>
+  <url><loc>https://schoolprojectsphilippines.com/arctic-animals-diorama</loc></url>
+  <url><loc>https://schoolprojectsphilippines.com/contact</loc></url>
+  <url><loc>https://schoolprojectsphilippines.com/desert-habitat-diorama</loc></url>
+  <url><loc>https://schoolprojectsphilippines.com/diorama-examples-for-school-projects</loc></url>
+  <url><loc>https://schoolprojectsphilippines.com/faq</loc></url>
+  <url><loc>https://schoolprojectsphilippines.com/forest-animals-for-diorama</loc></url>
+  <url><loc>https://schoolprojectsphilippines.com/forest-habitat-diorama</loc></url>
+  <url><loc>https://schoolprojectsphilippines.com/horse-farm-diorama</loc></url>
+  <url><loc>https://schoolprojectsphilippines.com/how-to-make-a-desert-diorama</loc></url>
+  <url><loc>https://schoolprojectsphilippines.com/how-to-make-a-forest-diorama</loc></url>
+  <url><loc>https://schoolprojectsphilippines.com/how-to-make-water-cycle-model</loc></url>
+  <url><loc>https://schoolprojectsphilippines.com/ocean-habitat-diorama</loc></url>
+  <url><loc>https://schoolprojectsphilippines.com/privacy</loc></url>
+  <url><loc>https://schoolprojectsphilippines.com/rainforest-habitat-diorama</loc></url>
+  <url><loc>https://schoolprojectsphilippines.com/refund-policy</loc></url>
+  <url><loc>https://schoolprojectsphilippines.com/savanna-habitat-diorama</loc></url>
+  <url><loc>https://schoolprojectsphilippines.com/terms</loc></url>
+  <url><loc>https://schoolprojectsphilippines.com/volcano-school-project-ph</loc></url>
+  <url><loc>https://schoolprojectsphilippines.com/water-cycle-project</loc></url>
+</urlset>
